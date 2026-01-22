@@ -12,7 +12,7 @@
 
 # Optimization for assets (optional but good practice)
 [[headers]]
-  for = "/images/*"
+  for = "/public/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
@@ -21,17 +21,3 @@
   for = "/public/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
-
-# --- Redirection vers nouveau domaine ---
-# Décommentez les lignes ci-dessous et remplacez l'URL pour activer la redirection
-# [[redirects]]
-#   from = "/*"
-#   to = "https://www.votre-nouveau-domaine.com/:splat"
-#   status = 301
-#   force = true
-
-# Redirection de base (Canonical)
-[[redirects]]
-  from = "/index.html"
-  to = "/"
-  status = 301
